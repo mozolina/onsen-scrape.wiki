@@ -10,4 +10,4 @@ Each character has 3 files with different purposes:
 * .tro - 3D models
 * .trs - maps sounds to different actions (e.g. when Toro does clap02, N7.wav will play)
 
-The files in `/data/ohanashi/osn/` define the position of the characters in various scenes.
+The files in `/data/ohanashi/osn/` define the position and size of the Pokepi in different scenes, as well as the position of lighting and the camera.
